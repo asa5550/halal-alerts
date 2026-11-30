@@ -5,8 +5,8 @@
   "UMMA": "HOLD",
   "SPTE": "HOLD",
   "NVDA": "REDUCE",
-  "AAPL": "ACCUMULATE",
-  "AVGO": "REDUCE",
+  "AAPL": "HOLD",
+  "AVGO": "HOLD",
   "LLY": "ACCUMULATE",
   "TSLA": "AVOID",
   "GOOGL": "AVOID",
@@ -30,6 +30,14 @@
  },
  "alert_keys": {},
  "items": [
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
+   "guid": "2e6866f95a3f430196a225f3894c2db46f246a69",
+   "pubDate": "Mon, 30 Nov 2026 16:55:59 +0000",
+   "anchor": ""
+  },
   {
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
@@ -340,7 +348,7 @@
    },
    {
     "domain": "us_halal",
-    "symbol": "AAPL",
+    "symbol": "LLY",
     "omr": 29.5,
     "note": "ACCUMULATE"
    },
@@ -358,5 +366,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-11-29"
+ "msx_fail_day": "2026-11-30"
 }
