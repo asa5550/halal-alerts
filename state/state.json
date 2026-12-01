@@ -13,7 +13,7 @@
   "MSFT": "AVOID",
   "RMAU": "REDUCE",
   "GLD": "REDUCE",
-  "9405": "REDUCE",
+  "9405": "HOLD",
   "AAAU": "REDUCE",
   "SLV": "AVOID",
   "DBC": "AVOID",
@@ -30,6 +30,22 @@
  },
  "alert_keys": {},
  "items": [
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
+   "guid": "81583de267eea79463586681e5fab80ca56ac778",
+   "pubDate": "Tue, 01 Dec 2026 23:53:30 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\udcc5 December plan: deploy 100 OMR",
+   "body": "US Halal: SPUS 29.50 OMR \u2248 1.38 units, ACCUMULATE | US Halal: LLY 29.50 OMR \u2248 0.05572 units, ACCUMULATE | Commodities: \u2014 18.00 OMR, No BUY/ACCUMULATE signal: keep as cash, re-check next month | MSX: OQGN 23.00 OMR \u2248 104 shares, ACCUMULATE",
+   "category": "plan",
+   "guid": "5c311ab5abb0a7fa3e6b539eacfb5e40270abbe4",
+   "pubDate": "Tue, 01 Dec 2026 23:53:30 +0000",
+   "anchor": "plan"
+  },
   {
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
@@ -335,10 +351,10 @@
    "anchor": "plan"
   }
  ],
- "plan_month": "2026-11",
+ "plan_month": "2026-12",
  "digest_week": "2026-W48",
  "plan": {
-  "month": "2026-11",
+  "month": "2026-12",
   "lines": [
    {
     "domain": "us_halal",
@@ -366,5 +382,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-11-30"
+ "msx_fail_day": "2026-12-01"
 }
