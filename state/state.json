@@ -34,6 +34,14 @@
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
    "category": "system",
+   "guid": "f3971320a3ddc856db768334f6c8beea15c1ca03",
+   "pubDate": "Thu, 03 Dec 2026 05:02:28 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
    "guid": "81583de267eea79463586681e5fab80ca56ac778",
    "pubDate": "Tue, 01 Dec 2026 23:53:30 +0000",
    "anchor": ""
@@ -382,5 +390,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-01"
+ "msx_fail_day": "2026-12-03"
 }
