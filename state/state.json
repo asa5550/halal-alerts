@@ -34,6 +34,22 @@
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
    "category": "system",
+   "guid": "af7befd0ebbd8f303b3da081bb685d35e6d4ca08",
+   "pubDate": "Sun, 13 Dec 2026 19:56:59 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\uddde\ufe0f Weekly digest 2026-W50",
+   "body": "Portfolio no holdings. Holdings: none. BUY signals: none.",
+   "category": "digest",
+   "guid": "f15c1ad474abaf276e9fcde7dc3e1edc14b8f898",
+   "pubDate": "Sun, 13 Dec 2026 19:56:59 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
    "guid": "d8c8f7bdf5a9b06572f39bc4f363b24d809174ac",
    "pubDate": "Sat, 12 Dec 2026 20:44:48 +0000",
    "anchor": ""
@@ -440,7 +456,7 @@
   }
  ],
  "plan_month": "2026-12",
- "digest_week": "2026-W49",
+ "digest_week": "2026-W50",
  "plan": {
   "month": "2026-12",
   "lines": [
@@ -470,5 +486,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-12"
+ "msx_fail_day": "2026-12-13"
 }
