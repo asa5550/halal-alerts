@@ -13,7 +13,7 @@
   "MSFT": "AVOID",
   "RMAU": "REDUCE",
   "GLD": "REDUCE",
-  "9405": "REDUCE",
+  "9405": "HOLD",
   "AAAU": "REDUCE",
   "SLV": "AVOID",
   "DBC": "AVOID",
@@ -30,6 +30,22 @@
  },
  "alert_keys": {},
  "items": [
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
+   "guid": "057f69ce5f06307d4a5e4adf4c116fbe708d5b46",
+   "pubDate": "Sun, 20 Dec 2026 10:51:01 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\uddde\ufe0f Weekly digest 2026-W51",
+   "body": "Portfolio no holdings. Holdings: none. BUY signals: none.",
+   "category": "digest",
+   "guid": "3ee3c71c7bb7bec1d5a025096eac034117ead779",
+   "pubDate": "Sun, 20 Dec 2026 10:51:01 +0000",
+   "anchor": ""
+  },
   {
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
@@ -496,7 +512,7 @@
   }
  ],
  "plan_month": "2026-12",
- "digest_week": "2026-W50",
+ "digest_week": "2026-W51",
  "plan": {
   "month": "2026-12",
   "lines": [
@@ -526,5 +542,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-19"
+ "msx_fail_day": "2026-12-20"
 }
