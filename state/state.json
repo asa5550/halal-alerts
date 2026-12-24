@@ -11,7 +11,7 @@
   "TSLA": "AVOID",
   "GOOGL": "AVOID",
   "MSFT": "AVOID",
-  "RMAU": "REDUCE",
+  "RMAU": "HOLD",
   "GLD": "REDUCE",
   "9405": "HOLD",
   "AAAU": "REDUCE",
@@ -30,6 +30,14 @@
  },
  "alert_keys": {},
  "items": [
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
+   "guid": "5014c8a67cdf081b1e600412436a2a0f29e45915",
+   "pubDate": "Thu, 24 Dec 2026 12:28:59 +0000",
+   "anchor": ""
+  },
   {
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
@@ -566,5 +574,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-23"
+ "msx_fail_day": "2026-12-24"
 }
