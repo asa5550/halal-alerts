@@ -1,6 +1,6 @@
 {
  "last_signal": {
-  "SPUS": "ACCUMULATE",
+  "SPUS": "HOLD",
   "HLAL": "REDUCE",
   "UMMA": "HOLD",
   "SPTE": "REDUCE",
@@ -30,6 +30,14 @@
  },
  "alert_keys": {},
  "items": [
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
+   "guid": "d30f4f2c2c95456c06f8c7793676b469f6a4157d",
+   "pubDate": "Fri, 25 Dec 2026 12:14:19 +0000",
+   "anchor": ""
+  },
   {
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
@@ -550,14 +558,8 @@
   "lines": [
    {
     "domain": "us_halal",
-    "symbol": "SPUS",
-    "omr": 29.5,
-    "note": "ACCUMULATE"
-   },
-   {
-    "domain": "us_halal",
     "symbol": "LLY",
-    "omr": 29.5,
+    "omr": 59.0,
     "note": "ACCUMULATE"
    },
    {
@@ -574,5 +576,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-24"
+ "msx_fail_day": "2026-12-25"
 }
