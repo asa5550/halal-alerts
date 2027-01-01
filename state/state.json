@@ -34,6 +34,22 @@
    "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
    "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
    "category": "system",
+   "guid": "79c915d11a23eac7f97233eb82319ecd4603deb6",
+   "pubDate": "Fri, 01 Jan 2027 13:40:42 +0000",
+   "anchor": ""
+  },
+  {
+   "title": "\ud83d\udcc5 January plan: deploy 100 OMR",
+   "body": "US Halal: LLY 59.00 OMR \u2248 0.1157 units, ACCUMULATE | Commodities: \u2014 18.00 OMR, No BUY/ACCUMULATE signal: keep as cash, re-check next month | MSX: OQGN 23.00 OMR \u2248 104 shares, ACCUMULATE",
+   "category": "plan",
+   "guid": "50ea657e01c5cb939710e73c2a32f060eed526c5",
+   "pubDate": "Fri, 01 Jan 2027 13:40:42 +0000",
+   "anchor": "plan"
+  },
+  {
+   "title": "\ud83d\udee0\ufe0f MSX price fetch failed",
+   "body": "Couldn't read today's price for: BKNZ, OQGN, OQEP, ABRJ, OQBI, AACT, OTEL, BKMB, BKSB. Signals for these use the last stored price. Add today's close to manual_prices.csv in your private portfolio repo, or ask Claude to fix the parser.",
+   "category": "system",
    "guid": "8f6ed0e471f1b845b112744620b5a0dd360b1ce9",
    "pubDate": "Thu, 31 Dec 2026 13:07:31 +0000",
    "anchor": ""
@@ -607,10 +623,10 @@
    "anchor": "plan"
   }
  ],
- "plan_month": "2026-12",
+ "plan_month": "2027-01",
  "digest_week": "2026-W52",
  "plan": {
-  "month": "2026-12",
+  "month": "2027-01",
   "lines": [
    {
     "domain": "us_halal",
@@ -632,5 +648,5 @@
    }
   ]
  },
- "msx_fail_day": "2026-12-31"
+ "msx_fail_day": "2027-01-01"
 }
